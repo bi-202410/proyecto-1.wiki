@@ -4,6 +4,7 @@
 ### Entregables
 * [Documento](https://github.com/bi-202410/proyecto-1/blob/main/proyecto_1.pdf)
 * [Video](https://drive.google.com/file/d/1j84-WQgfDrqnasF7dzdeoP9DtpGXzj09/view?usp=sharing)
+* [Post en Padlet](https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202410-dl1kygd2nk4nzomo/wish/2945279202)
 * [Datos Etiquetados](https://github.com/bi-202410/proyecto-1/blob/main/data/resultados_estudiantes_g10.csv)
 * [Datos de entendimiento y prueba](https://github.com/bi-202410/proyecto-1/blob/main/data/prep_tipo1_entrenamiento_estudiantes.csv)
 * [Notebook Ejecutado](https://github.com/bi-202410/proyecto-1/blob/main/text-analysis.ipynb)
